@@ -227,6 +227,42 @@ entries:
     version: 0.1.0
   bazarr:
   - apiVersion: v2
+    appVersion: 1.6.3
+    created: "2026-12-15T19:44:15.987064288Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.4.0
+    description: Companion application to Sonarr and Radarr to manage and download
+      subtitles
+    digest: bd895721176603ee02933462fc389630c8b4937ec6f51938a0fd57a0f4e48c68
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/bazarr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/bazarr/icon.png
+    keywords:
+    - subtitles
+    - torrent
+    - bittorrent
+    - usenet
+    - manager
+    - radarr
+    - sonarr
+    - bazarr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: bazarr
+    sources:
+    - https://github.com/morpheus65535/Bazarr
+    - https://github.com/linuxserver/docker-bazarr
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/bazarr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/bazarr-1.1.6/bazarr-1.1.6.tgz
+    version: 1.1.6
+  - apiVersion: v2
     appVersion: 1.6.2
     created: "2026-12-12T20:16:26.387788474Z"
     dependencies:
@@ -5829,4 +5865,4 @@ entries:
     urls:
     - https://github.com/Munsio/media-servarr/releases/download/transmission-0.7.3/transmission-0.7.3.tgz
     version: 0.7.3
-generated: "2026-12-13T11:12:42.14204588Z"
+generated: "2026-12-15T19:44:15.987314535Z"
