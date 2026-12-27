@@ -52,7 +52,7 @@ app-template:
         main:
           image:
             repository: ghcr.io/linuxserver/prowlarr
-            tag: "3.1.0"
+            tag: "3.2.1"
           env:
             PGID: "1000"
             PUID: "1000"
