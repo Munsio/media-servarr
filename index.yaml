@@ -2,6 +2,38 @@ apiVersion: v1
 entries:
   audiobookshelf:
   - apiVersion: v2
+    appVersion: 3.0.1
+    created: "2026-12-27T12:36:11.24759831Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.4.0
+    description: A self-hosted audiobook and podcast server
+    digest: b720a60c85eca935008273d0f9fa010d2b7278ea8d79095f4ef249a139c8e7f7
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/audiobookshelf
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/audiobookshelf/icon.png
+    keywords:
+    - audiobooks
+    - podcasts
+    - books
+    - reader
+    - library
+    - manager
+    - media
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: audiobookshelf
+    sources:
+    - https://github.com/advplyr/audiobookshelf
+    - https://github.com/Munsio/media-servarr/tree/main/charts/audiobookshelf
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/audiobookshelf-0.1.8/audiobookshelf-0.1.8.tgz
+    version: 0.1.8
+  - apiVersion: v2
     appVersion: 3.0.0
     created: "2026-12-20T22:47:47.481323163Z"
     dependencies:
@@ -5959,4 +5991,4 @@ entries:
     urls:
     - https://github.com/Munsio/media-servarr/releases/download/transmission-0.7.3/transmission-0.7.3.tgz
     version: 0.7.3
-generated: "2026-12-27T12:36:00.732522573Z"
+generated: "2026-12-27T12:36:11.247937343Z"
