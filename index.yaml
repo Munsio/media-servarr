@@ -3,6 +3,38 @@ entries:
   audiobookshelf:
   - apiVersion: v2
     appVersion: 3.0.1
+    created: "2026-12-30T19:50:49.527668162Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: A self-hosted audiobook and podcast server
+    digest: 37c665fffc9a2a466ec3bb96368b0309a56608c16722f13822747af207ab1227
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/audiobookshelf
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/audiobookshelf/icon.png
+    keywords:
+    - audiobooks
+    - podcasts
+    - books
+    - reader
+    - library
+    - manager
+    - media
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: audiobookshelf
+    sources:
+    - https://github.com/advplyr/audiobookshelf
+    - https://github.com/Munsio/media-servarr/tree/main/charts/audiobookshelf
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/audiobookshelf-0.1.9/audiobookshelf-0.1.9.tgz
+    version: 0.1.9
+  - apiVersion: v2
+    appVersion: 3.0.1
     created: "2026-12-27T12:36:11.24759831Z"
     dependencies:
     - name: app-template
@@ -290,6 +322,42 @@ entries:
     - https://github.com/Munsio/media-servarr/releases/download/audiobookshelf-0.1.0/audiobookshelf-0.1.0.tgz
     version: 0.1.0
   bazarr:
+  - apiVersion: v2
+    appVersion: 1.6.3
+    created: "2026-12-30T19:50:49.813165245Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: Companion application to Sonarr and Radarr to manage and download
+      subtitles
+    digest: 4ccde81396a0d228c3ee37afacec027299a8b6c54bd4931194f0838efb68b17a
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/bazarr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/bazarr/icon.png
+    keywords:
+    - subtitles
+    - torrent
+    - bittorrent
+    - usenet
+    - manager
+    - radarr
+    - sonarr
+    - bazarr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: bazarr
+    sources:
+    - https://github.com/morpheus65535/Bazarr
+    - https://github.com/linuxserver/docker-bazarr
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/bazarr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/bazarr-1.1.7/bazarr-1.1.7.tgz
+    version: 1.1.7
   - apiVersion: v2
     appVersion: 1.6.3
     created: "2026-12-15T19:44:15.987064288Z"
@@ -2334,6 +2402,42 @@ entries:
   jellyfin:
   - apiVersion: v2
     appVersion: "12.4"
+    created: "2026-12-30T19:50:50.013533862Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: A free software media system that puts you in control of managing
+      and streaming your media
+    digest: 90fb3fd855e81b203319abc7462c98582f4b81b1487e5744c94a8ce06b83d5f0
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/jellyfin
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/jellyfin/icon.png
+    keywords:
+    - music
+    - tv
+    - television
+    - film
+    - movie
+    - ebooks
+    - manager
+    - stream
+    - media
+    - jellyfin
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: jellyfin
+    sources:
+    - https://github.com/jellyfin/jellyfin
+    - https://github.com/Munsio/media-servarr/tree/main/charts/jellyfin
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/jellyfin-1.1.6/jellyfin-1.1.6.tgz
+    version: 1.1.6
+  - apiVersion: v2
+    appVersion: "12.4"
     created: "2026-12-12T20:16:26.624249038Z"
     dependencies:
     - name: app-template
@@ -3352,6 +3456,38 @@ entries:
   prowlarr:
   - apiVersion: v2
     appVersion: 3.2.1
+    created: "2026-12-30T19:50:50.287434035Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: BitTorrent indexer management
+    digest: 4fa0deb38bb167d857242cb827a7b5cdcbfd06b219d1bdef973c38d36d8256c3
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/prowlarr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/prowlarr/icon.png
+    keywords:
+    - bittorrent
+    - torrent
+    - download
+    - indexer
+    - prowlarr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: prowlarr
+    sources:
+    - https://github.com/Prowlarr/Prowlarr
+    - https://github.com/linuxserver/docker-prowlarr
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/prowlarr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/prowlarr-1.1.10/prowlarr-1.1.10.tgz
+    version: 1.1.10
+  - apiVersion: v2
+    appVersion: 3.2.1
     created: "2026-12-27T12:36:00.732226218Z"
     dependencies:
     - name: app-template
@@ -3991,6 +4127,40 @@ entries:
     - https://github.com/Munsio/media-servarr/releases/download/prowlarr-0.10.0/prowlarr-0.10.0.tgz
     version: 0.10.0
   radarr:
+  - apiVersion: v2
+    appVersion: 7.1.2
+    created: "2026-12-30T19:50:50.511776864Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: Movie collection manager for Usenet and BitTorrent users
+    digest: 4014cb866082789ba95ee84cabf72a26f6ccd14e20ab9961ec2890c05b17765e
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/radarr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/radarr/icon.png
+    keywords:
+    - film
+    - movies
+    - torrent
+    - bittorrent
+    - usenet
+    - manager
+    - radarr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: radarr
+    sources:
+    - https://github.com/Radarr/Radarr
+    - https://github.com/linuxserver/docker-radarr
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/radarr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/radarr-1.3.6/radarr-1.3.6.tgz
+    version: 1.3.6
   - apiVersion: v2
     appVersion: 7.1.2
     created: "2026-12-27T12:36:22.589758215Z"
@@ -4751,6 +4921,36 @@ entries:
   sabnzbd:
   - apiVersion: v2
     appVersion: 5.2.0
+    created: "2026-12-30T19:50:50.743681209Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: SABnzbd is a program to download binary files from Usenet servers
+    digest: eb7394b20c28b4f3bc170f7283dc30a5ee2d961feb23996c8f1eceedde59a585
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/sabnzbd
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/sabnzbd/icon.png
+    keywords:
+    - usenet
+    - newsreader
+    - sabnzbd
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: sabnzbd
+    sources:
+    - https://github.com/sabnzbd/sabnzbd
+    - https://hub.docker.com/r/linuxserver/sabnzbd
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/sabnzbd
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/sabnzbd-1.1.7/sabnzbd-1.1.7.tgz
+    version: 1.1.7
+  - apiVersion: v2
+    appVersion: 5.2.0
     created: "2026-12-15T19:45:35.208363404Z"
     dependencies:
     - name: app-template
@@ -5172,6 +5372,42 @@ entries:
   seerr:
   - apiVersion: v2
     appVersion: v3.5.2
+    created: "2026-12-30T19:50:50.961769626Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: Free and open source software for managing requests for your media
+      library, the unified successor to Overseerr and Jellyseerr
+    digest: 5d1d06452c17bdc175d93a9721e508769e959ca591a7df3048d943e390edf28b
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/seerr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/seerr/icon.png
+    keywords:
+    - requests
+    - jellyfin
+    - plex
+    - emby
+    - radarr
+    - sonarr
+    - manager
+    - overseerr
+    - jellyseerr
+    - seerr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: seerr
+    sources:
+    - https://github.com/seerr-team/seerr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/seerr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/seerr-1.0.6/seerr-1.0.6.tgz
+    version: 1.0.6
+  - apiVersion: v2
+    appVersion: v3.5.2
     created: "2026-12-12T20:16:27.32461519Z"
     dependencies:
     - name: app-template
@@ -5387,6 +5623,41 @@ entries:
     - https://github.com/Munsio/media-servarr/releases/download/seerr-1.0.0/seerr-1.0.0.tgz
     version: 1.0.0
   sonarr:
+  - apiVersion: v2
+    appVersion: 4.0.20
+    created: "2026-12-30T19:50:51.152163236Z"
+    dependencies:
+    - name: app-template
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.5.2
+    description: Television series manager for Usenet and BitTorrent users
+    digest: 9ab2ebeb87a2dc355c5effb20ad10321813682dd777b57042eac2a6061666f55
+    home: https://github.com/Munsio/media-servarr/tree/main/charts/sonarr
+    icon: https://github.com/Munsio/media-servarr/blob/main/charts/sonarr/icon.png
+    keywords:
+    - tv
+    - television
+    - series
+    - torrent
+    - bittorrent
+    - usenet
+    - manager
+    - sonarr
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: git@treml.dev
+      name: media-servarr
+      url: https://github.com/Munsio/media-servarr/
+    name: sonarr
+    sources:
+    - https://github.com/Sonarr/Sonarr
+    - https://github.com/linuxserver/docker-sonarr
+    - https://ghcr.io/onedr0p/exportarr
+    - https://github.com/Munsio/media-servarr/tree/main/charts/sonarr
+    type: application
+    urls:
+    - https://github.com/Munsio/media-servarr/releases/download/sonarr-1.1.6/sonarr-1.1.6.tgz
+    version: 1.1.6
   - apiVersion: v2
     appVersion: 4.0.20
     created: "2026-12-12T20:16:27.527054121Z"
@@ -6025,4 +6296,4 @@ entries:
     urls:
     - https://github.com/Munsio/media-servarr/releases/download/transmission-0.7.3/transmission-0.7.3.tgz
     version: 0.7.3
-generated: "2026-12-27T12:36:22.590072625Z"
+generated: "2026-12-30T19:50:51.152603244Z"
